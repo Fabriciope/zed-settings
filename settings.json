@@ -1,14 +1,26 @@
 {
+  "show_edit_predictions": false,
+  "agent": {
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-4o"
+    },
+    "model_parameters": []
+  },
+  "features": {
+    "edit_prediction_provider": "zed"
+  },
   "vim_mode": true,
 
-  // NOTE: font
   "cursor_blink": false,
-  "relative_line_numbers": true,
+  "relative_line_numbers": "enabled",
   "buffer_font_family": "JetBrainsMono Nerd Font Mono",
   "ui_font_size": 15,
   "buffer_font_size": 12,
+  "buffer_line_height": "standard",
 
   "format_on_save": "off",
+  "ensure_final_newline_on_save": true,
 
   "diagnostics": {
     "button": true,
@@ -19,8 +31,7 @@
       "padding": 3,
       "min_column": 0,
       "max_severity": null
-    },
-    "cargo": null
+    }
   },
 
   "project_panel": {
@@ -28,7 +39,7 @@
     "dock": "right",
     "indent_size": 14,
     "entry_spacing": "standard",
-    "default_width": 250
+    "default_width": 350
   },
 
   "toolbar": {
@@ -40,6 +51,7 @@
   },
 
   "terminal": {
+    "default_height": 450,
     "toolbar": {
       "breadcrumbs": false
     }
@@ -59,8 +71,8 @@
 
   "theme": {
     "mode": "system",
-    "light": "Kanso Pearl",
-    "dark": "Rosé Pine"
+    "light": "Ayu Dark",
+    "dark": "Bamboo Multiplex"
   },
-  "icon_theme": "JetBrains Icons Dark"
+  "icon_theme": "Catppuccin Mocha"
 }
