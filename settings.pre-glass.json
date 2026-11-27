@@ -1,0 +1,155 @@
+{
+  "code_lens": "on",
+  "languages": {
+    "PHP": {
+      "prettier": {
+        "allowed": false
+      },
+      "inlay_hints": {
+        "show_background": false,
+        "enabled": true
+      }
+    }
+  },
+  "markdown_preview": {
+    "font_family": "Inter"
+  },
+  "ui_font_family": "Inter",
+  "diagnostics_max_severity": "error",
+  "disable_ai": false,
+  "cli_default_open_behavior": "new_window",
+  "edit_predictions": {
+    "provider": "zed"
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "collaboration_panel": {
+    "dock": "right"
+  },
+  "git_panel": {
+    "dock": "right",
+    "tree_view": false
+  },
+  "outline_panel": {
+    "dock": "right",
+    "button": true
+  },
+  "agent_ui_font_size": 14.0,
+  "show_edit_predictions": true,
+  "agent": {
+    "dock": "left",
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-4o"
+    },
+    "model_parameters": []
+  },
+  "vim_mode": true,
+
+  "cursor_blink": false,
+  "relative_line_numbers": "enabled",
+  "buffer_font_family": "JetBrains Mono",
+  "buffer_font_features": {
+    "calt": true,
+  },
+  "ui_font_size": 17.0,
+  "buffer_font_size": 13.0,
+  "buffer_line_height": {
+    "custom": 1.7999999523162842
+  },
+
+  "format_on_save": "off",
+  "ensure_final_newline_on_save": true,
+  "formatter": "language_server",
+
+  "diagnostics": {
+    "button": true,
+    "include_warnings": true,
+    "inline": {
+      "enabled": true,
+      "update_debounce_ms": 150,
+      "padding": 3,
+      "min_column": 0,
+      "max_severity": null
+    }
+  },
+
+  "project_panel": {
+    "git_status_indicator": false,
+    "diagnostic_badges": false,
+    "show_diagnostics": "errors",
+    "folder_indicator": "icon",
+    "hide_hidden": false,
+    "hide_root": true,
+    "sticky_scroll": true,
+    "auto_reveal_entries": true,
+    "starts_open": true,
+    "git_status": true,
+    "file_icons": true,
+    "hide_gitignore": false,
+    "button": true,
+    "auto_fold_dirs": true,
+    "dock": "right",
+    "indent_size": 15.0,
+    "entry_spacing": "standard",
+    "default_width": 350
+  },
+
+  "toolbar": {
+    "breadcrumbs": false,
+    "quick_actions": false,
+    "selections_menu": false,
+    "agent_review": false,
+    "code_actions": false
+  },
+
+  "terminal": {
+    "font_size": 13.0,
+    "default_height": 450,
+    "toolbar": {
+      "breadcrumbs": false
+    }
+  },
+
+  "tab_bar": {
+    "show": true,
+    "show_tab_bar_buttons": false,
+    "show_nav_history_buttons": false
+  },
+
+  "tabs": {
+    "file_icons": true,
+    "show_diagnostics": "all",
+    "git_status": true
+  },
+
+  "theme": {
+    "mode": "dark",
+    "light": "Azulejo Brutalism Light",
+    "dark": "Bamboo Multiplex"
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "JetBrains New UI Icons (Dark)",
+    "dark": "VSCode Icons for Zed (Dark)"
+  },
+  "semantic_tokens": "combined",
+  "global_lsp_settings": {
+    "semantic_token_rules": [
+      { "token_type": "keyword", "token_modifiers": ["todo"],       "foreground_color": "#FF8C00", "background_color": "#2B1700", "font_weight": "bold" },
+      { "token_type": "keyword", "token_modifiers": ["fixme"],      "foreground_color": "#FF2D55", "background_color": "#2B0011", "font_weight": "bold" },
+      { "token_type": "keyword", "token_modifiers": ["hack"],       "foreground_color": "#FFD60A", "background_color": "#272100", "font_weight": "bold" },
+      { "token_type": "keyword", "token_modifiers": ["note"],       "foreground_color": "#0A84FF", "background_color": "#001B2B", "font_weight": "bold" },
+      { "token_type": "keyword", "token_modifiers": ["info"],       "foreground_color": "#0A84FF", "background_color": "#001B2B", "font_weight": "bold" },
+      { "token_type": "keyword", "token_modifiers": ["warn"],       "foreground_color": "#FF9F0A", "background_color": "#271B00", "font_weight": "bold" },
+      { "token_type": "keyword", "token_modifiers": ["warning"],    "foreground_color": "#FF9F0A", "background_color": "#271B00", "font_weight": "bold" },
+      { "token_type": "keyword", "token_modifiers": ["bug"],        "foreground_color": "#FF453A", "background_color": "#2B0A00", "font_weight": "bold" },
+      { "token_type": "keyword", "token_modifiers": ["xxx"],        "foreground_color": "#BF5AF2", "background_color": "#1B0029", "font_weight": "bold" },
+      { "token_type": "keyword", "token_modifiers": ["deprecated"], "foreground_color": "#98989D", "background_color": "#1A1A1A", "font_weight": "bold" },
+      { "token_type": "keyword", "token_modifiers": ["next"], "foreground_color": "#98989D", "background_color": "#1A1A1A", "font_weight": "bold" }
+    ]
+  }
+}
